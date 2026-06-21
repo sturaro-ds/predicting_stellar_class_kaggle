@@ -1,3 +1,7 @@
+# Predicting Stellar Class
+
+![Predicting Stellar Class](image_s6e6.jpeg)
+
 # About Dataset
 
 ## Context
